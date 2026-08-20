@@ -1,0 +1,4 @@
+interface:
+  display_name: "Sol-Grok Handoff"
+  short_description: "Route Grok work and Sol review across conversations"
+  default_prompt: "Resume the next Sol-Grok work package from NEXT.md and update structured handoff files."

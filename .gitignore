@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.log
+.DS_Store
+Thumbs.db
+.venv/
+venv/
+.idea/
+.vscode/
+
+# Runtime handoff state belongs to the target project and may contain local context.
+.agent-handoffs/
